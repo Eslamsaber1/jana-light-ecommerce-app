@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
 import 'package:janalight/features/my_order/presentation/components/CancelSuccessPage.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
+//import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class CancelOrderPage extends StatefulWidget {
   const CancelOrderPage({super.key});
@@ -152,7 +152,7 @@ class _CancelOrderPageState extends State<CancelOrderPage> {
         ],
       ),
 
-      bottomNavigationBar: const CustomBottomNavBar(),
+//      bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 

@@ -5,7 +5,7 @@ import 'package:janalight/features/my_order/presentation/components/leave_review
 import 'package:janalight/features/my_order/presentation/components/order_card.dart';
 import 'package:janalight/features/my_order/presentation/components/order_tap_button.dart';
 import 'package:janalight/features/my_order/presentation/ui_screen/cancel_order_screen.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
+//import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class MyOrdersPage extends StatefulWidget {
   const MyOrdersPage({super.key});
@@ -128,7 +128,7 @@ class _MyOrdersPageState extends State<MyOrdersPage> {
           ],
         ),
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
+  //    bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 

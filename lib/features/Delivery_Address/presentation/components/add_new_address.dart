@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class AddNewAddressPage extends StatefulWidget {
   const AddNewAddressPage({super.key});
@@ -87,7 +86,6 @@ class _AddNewAddressPageState extends State<AddNewAddressPage> {
           ),
         ),
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
-import 'package:janalight/features/home/presentation/components/product_card.dart'; 
+import 'package:janalight/features/home/presentation/components/product_card.dart';
+import 'package:janalight/features/home/presentation/ui_screen/main_navigation_screen.dart';
 
 class FavoritesScreen extends StatelessWidget {
   const FavoritesScreen({super.key});
@@ -17,11 +17,14 @@ class FavoritesScreen extends StatelessWidget {
       extendBody: true,
       appBar: AppBar(
         backgroundColor: Colors.transparent,
+        automaticallyImplyLeading: false,
         elevation: 0,
         centerTitle: true,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back_ios, color: Colors.white, size: 20),
-          onPressed: () => Navigator.pop(context),
+          onPressed: () {
+            MainNavigationScreen.of(context)?.changePage(0);
+          },
         ),
         title: Row(
           mainAxisSize: MainAxisSize.min,
@@ -29,8 +32,8 @@ class FavoritesScreen extends StatelessWidget {
             Text(
               "Favorites ",
               style: TextStyle(
-                color: Colors.white, 
-                fontWeight: FontWeight.bold, 
+                color: Colors.white,
+                fontWeight: FontWeight.bold,
                 fontSize: 22,
               ),
             ),
@@ -38,7 +41,6 @@ class FavoritesScreen extends StatelessWidget {
           ],
         ),
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
       body: Container(
         margin: EdgeInsets.only(top: screenHeight * 0.02),
         width: double.infinity,
@@ -58,7 +60,7 @@ class FavoritesScreen extends StatelessWidget {
             padding: EdgeInsets.zero,
             children: [
               SizedBox(height: screenHeight * 0.04),
-              
+
               Center(
                 child: Text(
                   "It's time to buy your favorite Products.",
@@ -79,8 +81,8 @@ class FavoritesScreen extends StatelessWidget {
                   shrinkWrap: true,
                   physics: const NeverScrollableScrollPhysics(),
                   gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                    crossAxisCount: 2, 
-                    childAspectRatio: 0.75, 
+                    crossAxisCount: 2,
+                    childAspectRatio: 0.75,
                     crossAxisSpacing: screenWidth * 0.02,
                     mainAxisSpacing: screenHeight * 0.02,
                   ),

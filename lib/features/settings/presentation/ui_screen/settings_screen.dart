@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
+//import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 import 'package:janalight/features/settings/presentation/ui_screen/password_setting_screen.dart';
 
 class SettingsPage extends StatelessWidget {
@@ -76,7 +76,7 @@ class SettingsPage extends StatelessWidget {
           ),
         ),
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
+//      bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 

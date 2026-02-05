@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
+import 'package:janalight/features/home/presentation/ui_screen/main_navigation_screen.dart';
 
 class ContactUsPage extends StatelessWidget {
   const ContactUsPage({super.key});
@@ -15,6 +15,12 @@ class ContactUsPage extends StatelessWidget {
       backgroundColor: AppColors.primary,
       extendBody: true,
       appBar: AppBar(
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back_ios, color: Colors.white, size: 20),
+          onPressed: () {
+            MainNavigationScreen.of(context)?.changePage(0);
+          },
+        ),
         title: const Column(
           children: [
             Text(
@@ -35,14 +41,11 @@ class ContactUsPage extends StatelessWidget {
           ],
         ),
         centerTitle: true,
+        automaticallyImplyLeading: false,
         backgroundColor: AppColors.primary,
         elevation: 0,
         scrolledUnderElevation: 0,
         surfaceTintColor: Colors.transparent,
-        leading: IconButton(
-          icon: const Icon(Icons.arrow_back_ios, color: Colors.white),
-          onPressed: () => Navigator.pop(context),
-        ),
       ),
       body: Container(
         width: double.infinity,
@@ -75,7 +78,6 @@ class ContactUsPage extends StatelessWidget {
           ),
         ),
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 

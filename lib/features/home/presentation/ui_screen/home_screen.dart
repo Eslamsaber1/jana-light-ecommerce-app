@@ -6,7 +6,6 @@ import 'package:janalight/features/home/presentation/components/custom_header.da
 import 'package:janalight/features/home/presentation/components/custom_menu_drawer.dart';
 import 'package:janalight/features/home/presentation/components/discounts_section.dart';
 import 'package:janalight/features/home/presentation/components/recommend_section.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -23,7 +22,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
     return Scaffold(
       backgroundColor: Colors.white,
-     // extendBody: true,
+      extendBody: true,
       drawer: const CustomMenuDrawer(),
       body: SingleChildScrollView(
         child: Column(
@@ -40,11 +39,10 @@ class _HomeScreenState extends State<HomeScreen> {
             const RecommendSection(),
             const BestSellerSlider(),
             const BrandsSection(),
-            const SizedBox(height: 20),
+            const SizedBox(height: 50),
           ],
         ),
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 }

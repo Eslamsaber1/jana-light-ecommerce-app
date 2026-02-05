@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
 import 'package:janalight/features/home/presentation/components/categories_section.dart';
-import 'package:janalight/features/my_cart/presentation/ui_screen/my_cart_screen.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
-import 'package:janalight/features/profile/presentation/ui_screen/profile_screen.dart';
+import 'package:janalight/features/home/presentation/ui_screen/main_navigation_screen.dart';
 
 class CategoriesScreen extends StatelessWidget {
   const CategoriesScreen({super.key});
@@ -19,11 +17,14 @@ class CategoriesScreen extends StatelessWidget {
       extendBody: true,
       appBar: AppBar(
         backgroundColor: Colors.transparent,
+        automaticallyImplyLeading: false,
         elevation: 0,
         centerTitle: true,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back_ios, color: Colors.white, size: 20),
-          onPressed: () => Navigator.pop(context),
+          onPressed: () {
+            MainNavigationScreen.of(context)?.changePage(0);
+          },
         ),
         title: const Text(
           "Categories",
@@ -33,33 +34,7 @@ class CategoriesScreen extends StatelessWidget {
             fontSize: 22,
           ),
         ),
-        actions: [
-          GestureDetector(
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (c) => CartScreen()),
-              );
-            },
-            child: const Icon(
-              Icons.shopping_cart_outlined,
-              color: Colors.white,
-            ),
-          ),
-          SizedBox(width: screenWidth * 0.03),
-          GestureDetector(
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (c) => ProfilePage()),
-              );
-            },
-            child: const Icon(Icons.person_outline, color: Colors.white),
-          ),
-          SizedBox(width: screenWidth * 0.05),
-        ],
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
       body: Container(
         margin: EdgeInsets.only(top: screenHeight * 0.02),
         width: double.infinity,
@@ -83,7 +58,7 @@ class CategoriesScreen extends StatelessWidget {
               const CustomCategorySection(
                 isNavigable: false,
               ), // for Movement ban in category screen
-              
+
               SizedBox(height: screenHeight * 0.02),
               //Items Section
               _buildSectionHeader("Items", screenWidth),

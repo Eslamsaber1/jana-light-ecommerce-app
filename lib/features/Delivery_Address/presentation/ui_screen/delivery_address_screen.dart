@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
 import 'package:janalight/features/Delivery_Address/presentation/components/add_new_address.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class DeliveryAddressPage extends StatefulWidget {
   const DeliveryAddressPage({super.key});
@@ -11,10 +10,10 @@ class DeliveryAddressPage extends StatefulWidget {
 }
 
 class _DeliveryAddressPageState extends State<DeliveryAddressPage> {
-  // متغير لتحديد العنوان المختار حالياً (Home هو الافتراضي مثلاً)
+  // Default Selected Address 
   String selectedAddress = "My home";
 
-  // قائمة العناوين (بيانات تجريبية تحاكي ما يضيفه المستخدم)
+  // List Of Addresses
   final List<Map<String, String>> addresses = [
     {
       "title": "My home",
@@ -178,7 +177,6 @@ class _DeliveryAddressPageState extends State<DeliveryAddressPage> {
           ],
         ),
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 }

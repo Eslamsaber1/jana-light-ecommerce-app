@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-import 'package:janalight/features/home/presentation/ui_screen/home_screen.dart';
+import 'package:janalight/features/home/presentation/ui_screen/main_navigation_screen.dart';
 
 class Splashscreen extends StatefulWidget {
   const Splashscreen({super.key});
@@ -13,11 +13,11 @@ class _SplashscreenState extends State<Splashscreen> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(seconds: 4), () {
+    Future.delayed(const Duration(seconds: 3), () {
       if (!mounted) return;
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) =>  HomeScreen()),
+        MaterialPageRoute(builder: (context) =>  MainNavigationScreen()),
       );
     });
   }

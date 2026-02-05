@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-import 'package:janalight/features/category_and_Filter/presentation/ui_screen/category_screen.dart';
+import 'package:janalight/features/home/presentation/ui_screen/main_navigation_screen.dart'
+    show MainNavigationScreen;
 import 'package:janalight/features/home/presentation/components/category_item.dart';
 
 class CustomCategorySection extends StatelessWidget {
-  // this variable for show the class open new page
   final bool isNavigable;
 
   const CustomCategorySection({super.key, this.isNavigable = true});
@@ -78,10 +78,7 @@ class CustomCategorySection extends StatelessWidget {
     return GestureDetector(
       onTap: () {
         if (isNavigable) {
-          Navigator.push(
-            context,
-            MaterialPageRoute(builder: (c) => const CategoriesScreen()),
-          );
+          MainNavigationScreen.of(context)?.changePage(1);
         } else {
           debugPrint("now you in category screen");
         }

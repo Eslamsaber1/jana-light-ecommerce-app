@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class ProfilePage extends StatefulWidget {
   const ProfilePage({super.key});
@@ -109,7 +108,7 @@ class _ProfilePageState extends State<ProfilePage> {
           ),
         ),
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
+  //    bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 

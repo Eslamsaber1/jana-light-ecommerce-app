@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class ProductDetailsScreen extends StatefulWidget {
   final String title;
@@ -57,7 +56,6 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen>
           ),
         ],
       ),
-      bottomNavigationBar: const CustomBottomNavBar(),
       body: Container(
         width: double.infinity,
         decoration: BoxDecoration(
@@ -69,7 +67,7 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen>
         ),
         child: Stack(
           children: [
-            // 1. المحتوى القابل للتمرير
+            // content scrolable
             SingleChildScrollView(
               padding: EdgeInsets.fromLTRB(20, 20, 20, 180 + bottomPadding),
               child: Column(
