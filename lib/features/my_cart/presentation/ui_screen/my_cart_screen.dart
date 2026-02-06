@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
 import 'package:janalight/features/my_cart/presentation/ui_screen/confirm_order_screen.dart';
-//import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class CartScreen extends StatelessWidget {
   const CartScreen({super.key});
@@ -40,7 +39,6 @@ class CartScreen extends StatelessWidget {
           ],
         ),
       ),
-//      bottomNavigationBar: const CustomBottomNavBar(),
       body: Container(
         margin: EdgeInsets.only(top: screenHeight * 0.02),
         width: double.infinity,
@@ -77,7 +75,7 @@ class CartScreen extends StatelessWidget {
 
               // checkout buttom
               Positioned(
-                bottom: screenHeight * 0.11 + bottomPadding,
+                bottom: screenHeight * 0.07 + bottomPadding,
                 left: screenWidth * 0.2,
                 right: screenWidth * 0.2,
 

@@ -147,7 +147,7 @@ class _DeliveryAddressPageState extends State<DeliveryAddressPage> {
             ),
 
             Padding(
-              padding: EdgeInsets.only(bottom: size.height * 0.12),
+              padding: EdgeInsets.only(bottom: size.height * 0.07),
               child: ElevatedButton(
                 onPressed: () {
                   Navigator.push(

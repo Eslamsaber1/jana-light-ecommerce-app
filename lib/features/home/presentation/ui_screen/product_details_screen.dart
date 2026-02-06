@@ -204,8 +204,7 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen>
 
             //  Add to Cart (Floating)
             Positioned(
-              // الحسبة دي بتخلي الزرار فوق الـ NavBar مهما كان نوع الموبايل
-              bottom: 90 + bottomPadding,
+              bottom: 50 + bottomPadding,
               left: 100,
               right: 100,
               child: ElevatedButton.icon(

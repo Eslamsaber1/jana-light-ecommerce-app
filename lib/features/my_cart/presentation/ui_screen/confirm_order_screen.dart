@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:janalight/core/theme/app_colors.dart';
-//import 'package:janalight/features/navbar/presentation/ui_screen/nav_bar_section.dart';
 
 class CheckoutScreen extends StatelessWidget {
   const CheckoutScreen({super.key});
@@ -32,7 +31,6 @@ class CheckoutScreen extends StatelessWidget {
           ),
         ),
       ),
-//      bottomNavigationBar: const CustomBottomNavBar(),
       body: Container(
         margin: EdgeInsets.only(top: screenHeight * 0.02),
         width: double.infinity,
@@ -85,12 +83,11 @@ class CheckoutScreen extends StatelessWidget {
 
               //Confirm Order buttom
               Positioned(
-                bottom: screenHeight * 0.11 + bottomPadding,
+                bottom: screenHeight * 0.07 + bottomPadding,
                 left: screenWidth * 0.2,
                 right: screenWidth * 0.2,
                 child: ElevatedButton(
                   onPressed: () {
-                    // كود إتمام الطلب
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.orange.shade800,

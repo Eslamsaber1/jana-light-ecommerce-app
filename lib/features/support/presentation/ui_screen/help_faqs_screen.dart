@@ -99,7 +99,6 @@ class _HelpFaqScreenState extends State<HelpFaqScreen> {
           ),
         ),
       ),
-//        bottomNavigationBar: const CustomBottomNavBar(),
     );
   }
 

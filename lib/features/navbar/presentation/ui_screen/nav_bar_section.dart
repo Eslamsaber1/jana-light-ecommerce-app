@@ -9,7 +9,6 @@ class CustomBottomNavBar extends StatelessWidget {
     super.key,
     required this.selectedIndex,
     required this.onItemTapped,
-    // تم حذف السطر اللي كان مسبب الأيرور من هنا ✅
   });
 
   @override
